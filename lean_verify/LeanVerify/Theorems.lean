@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms chinchilla_micro_rollup_reentrancy_blocked
+#print axioms chinchilla_micro_rollup_underpaid_rejected
+#print axioms chinchilla_micro_rollup_zero_owner_rejected
+#print axioms chinchilla_micro_rollup_mint_preserves_cap
+#print axioms chinchilla_micro_rollup_mint_conserves_supply_diff
+end LeanVerify
